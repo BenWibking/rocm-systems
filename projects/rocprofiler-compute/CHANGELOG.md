@@ -7,6 +7,10 @@ Full documentation for ROCm Compute Profiler is available at [https://rocm.docs.
 
 ### Added
 
+* `rocprof-compute analyze` writes the memory chart as an HTML page next to the workload, for example `mem_chart_gpu-0.html`.
+  * It shows the same values as the terminal chart.
+  * Click a stall to see its memory bandwidth guidance.
+
 ### Changed
 
 * Memory chart values in `--output-format db` and `csv` keep their full precision, like the other panels.
