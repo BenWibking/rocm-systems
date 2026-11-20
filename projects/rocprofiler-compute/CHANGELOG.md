@@ -11,6 +11,8 @@ Full documentation for ROCm Compute Profiler is available at [https://rocm.docs.
   * It shows the same values as the terminal chart.
   * Click a stall to see its memory bandwidth guidance.
 
+* The HTML memory chart lists the kernels; click one to show its chart.
+
 ### Changed
 
 * Memory chart values in `--output-format db` and `csv` keep their full precision, like the other panels.
