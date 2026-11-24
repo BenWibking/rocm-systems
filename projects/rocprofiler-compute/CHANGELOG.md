@@ -21,6 +21,8 @@ Full documentation for ROCm Compute Profiler is available at [https://rocm.docs.
 
 ### Optimized
 
+* `rocprof-compute analyze` evaluates per-kernel roofline data faster on workloads with many kernels.
+
 ### Resolved issues
 
 * Fixed Uncached Read Traffic (17.2.3) going above 100% on gfx908, gfx90a, gfx942 and gfx950.
