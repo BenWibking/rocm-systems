@@ -62,8 +62,8 @@ ROCm Compute Profiler. See :doc:`rocm:reference/gpu-arch-specs` for full AMD Ins
       * - Platform
         - Status
 
-      * - AMD Radeon Navi48
+      * - AMD Radeon RX 9070 / RX 9070 XT / Radeon AI PRO R9700 (Navi 48, gfx1201)
         - Supported ✅ (experimental, see :doc:`/conceptual/rdna/rdna-performance-model`)
 
-      * - Navi44 (gfx1200)
+      * - AMD Radeon Navi 44 (gfx1200)
         - No support ❌
