@@ -81,10 +81,10 @@ There are three high-level GPU analysis views:
    │ █░░░░░░░░░                   │Read   : 1.64e+04 instr │ ██████░░░░             │1569.627 GB/s │ ███░░░░░░░             │                │                        │                │                        ││                        ││                        │
    │ VGPRs 4                      │<---------------------- │                        │<------------ │                        │                │                        │                │                        ││                        ││ Write BW 1542.685 GB/s │
    │ SGPRs 16                     │Write  : 1.64e+04 instr │ Coalesce 25.0%         │              │                        │                │                        │                │                        ││                        ││                        │
-   │ Scratch Allocation 0 B       │----------------------> │ ██░░░░░░░░             │Write BW      │                        │                │                        │                │                        ││                        ││ Atomic BW 0.000 GB/s   │
-   │ LDS Allocation 0 B           │Atomic :        0 instr │                        │1513.097 GB/s │                        │                │                        │                │                        ││                        ││                        │
-   │ Workgroups per CU 62.1       │<---------------------> │                        │------------> │                        │                │                        │                │                        ││                        ││                        │
-   │                              │Buffer Request          │                        │              │                        │                │                        │                │                        ││                        ││                        │
+   │ AGPRs 4                      │----------------------> │ ██░░░░░░░░             │Write BW      │                        │                │                        │                │                        ││                        ││ Atomic BW 0.000 GB/s   │
+   │ Scratch Allocation 0 B       │Atomic :        0 instr │                        │1513.097 GB/s │                        │                │                        │                │                        ││                        ││                        │
+   │ LDS Allocation 0 B           │<---------------------> │                        │------------> │                        │                │                        │                │                        ││                        ││                        │
+   │ Workgroups per CU 62.1       │Buffer Request          │                        │              │                        │                │                        │                │                        ││                        ││                        │
    │                              │Read   :        0 instr │                        │Atomic BW     │                        │                │                        │                │                        ││                        ││                        │
    │                              │<---------------------- │                        │0.000 GB/s    │                        │                │                        │                │                        ││                        ││                        │
    │                              │Write  :        0 instr │                        │<-----------> │                        │                │                        │                │                        ││                        ││                        │
@@ -993,6 +993,9 @@ Analyze mode has these debug options:
 
 * ``--debug-metric-expression``: Print the counter data, and each metric's
   expression and inputs.
+
+* ``--debug-table-decimal <digits>``: Print the analyze tables with ``<digits>``
+  decimals instead of 2. The memory chart sets the decimals of each unit itself.
 
 * ``--debug-table-view``: Print every block as plain tables, including blocks
   that are normally drawn as a memory chart or a per-kernel roofline layout.
