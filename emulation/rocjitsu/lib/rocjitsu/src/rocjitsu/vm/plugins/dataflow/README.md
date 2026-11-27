@@ -57,3 +57,11 @@ Per-dispatch results go to `dataflow-dNNNNN.txt`.
 - `memtrace` writes one file per `debug_wave_id()`. With the IDs seen so far
   (all 0), waves overwrite each other's files. Key on a per-dispatch wave
   counter if you need every wave.
+
+## Analysis scripts
+
+[`tools/`](tools/) has the scripts used with this plugin for
+ROCm/llvm-project#5600: per-launch result comparison, link-time option
+bisection, LTO bitcode extraction, rocjitsu configs (including a 1-CU
+topology), passing/failing dataflow diffs, and a static MIR interference
+checker. See [`tools/README.md`](tools/README.md).
