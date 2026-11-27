@@ -34,6 +34,11 @@ rj_add_object_library(
     instruction_mix/plugin.cpp
 )
 
+rj_add_object_library(
+    rocjitsu_plugin_dataflow
+    dataflow/plugin.cpp
+)
+
 if(ROCJITSU_ENABLE_PERFSIM_PLUGIN)
     rj_add_object_library(
         rocjitsu_plugin_perfsim
@@ -162,6 +167,9 @@ if(CMAKE_SYSTEM_NAME STREQUAL "Linux")
     # the soname from that name, so the output name must carry the hyphen too.
     rj_add_plugin_so(instruction-mix rocjitsu_plugin_instruction_mix
         ${CMAKE_CURRENT_SOURCE_DIR}/instruction_mix/plugin_export.cpp
+    )
+    rj_add_plugin_so(dataflow rocjitsu_plugin_dataflow
+        ${CMAKE_CURRENT_SOURCE_DIR}/dataflow/plugin_export.cpp
     )
     if(ROCJITSU_ENABLE_PERFSIM_PLUGIN)
         rj_add_plugin_so(perfsim rocjitsu_plugin_perfsim

@@ -1248,7 +1248,7 @@ public:
   /// @details Reads storage without notifying execution plugins. Returns zero
   /// for an index outside the physical register file or a lane outside the
   /// stored lane range.
-  uint32_t debug_read_vgpr(uint32_t reg, uint32_t lane) const;
+  RJ_API_EXPORT uint32_t debug_read_vgpr(uint32_t reg, uint32_t lane) const;
 
   /// @brief Write one allocated SGPR from debugger state restore.
   void debug_write_sgpr(uint32_t reg, uint32_t value);
